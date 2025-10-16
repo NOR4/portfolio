@@ -1,0 +1,18 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "build": "npx tailwindcss-cli -i ./src/styles.css -o ./dist/tailwind.css --watch",
+    "dev": "npx tailwindcss -i ./src/styles.css -o ./dist/tailwind.css --watch"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.14",
+    "tailwindcss": "^4.1.13",
+    "tailwindcss-cli": "^0.1.2"
+  }
+}

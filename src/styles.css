@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+
+    /* Breaakpoints */
+    --breakpoint-xs: 350px;
+
+}
